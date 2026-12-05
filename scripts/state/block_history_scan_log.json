@@ -6,7 +6,7 @@
     ],
     [
       14803729,
-      15804083
+      15805897
     ]
   ],
   "confirmedProposals": [
@@ -79,6 +79,16 @@
       "priorityFeeRevenueEth": 0.003116476,
       "txCount": 95,
       "builderPaymentNote": null
+    },
+    {
+      "slot": 15804919,
+      "validatorIndex": 27234,
+      "blockNumber": 26564752,
+      "miner": "0xaf5da15c219df670acb8eb67e461505c23fc04c1",
+      "matchesExpectedFeeRecipient": null,
+      "priorityFeeRevenueEth": 0.008775175,
+      "txCount": 135,
+      "builderPaymentNote": "last tx is a plain 21000-gas transfer (possible builder payment, unverified heuristic)"
     }
   ]
 }
