@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T18:19:52.484601+00:00",
+  "generatedAt": "2026-12-06T00:17:58.423708+00:00",
   "source": "coingecko (public, no key)",
-  "ethUsd": 1337.05,
+  "ethUsd": 1337.3,
   "marketCapsSource": "coingecko (public, no key)",
-  "totalCryptoMarketCapUsd": 1660249904067,
-  "btcMarketCapUsd": 883414494729,
-  "ethMarketCapUsd": 163683909802
+  "totalCryptoMarketCapUsd": 1640397676551,
+  "btcMarketCapUsd": 868547064281,
+  "ethMarketCapUsd": 163177609375
 }
