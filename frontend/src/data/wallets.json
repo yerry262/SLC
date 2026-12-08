@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:17:45.306880+00:00",
+  "generatedAt": "2026-12-08T00:18:10.642160+00:00",
   "method": "eth_getBalance (Geth JSON-RPC, 'latest') against the home node over ethereum-wg",
   "nodeSource": "http://localhost:8545",
   "wallets": [
