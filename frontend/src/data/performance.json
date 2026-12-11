@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T12:20:58.287539+00:00",
-  "currentEpoch": 495228,
-  "currentSlot": 15847302,
+  "generatedAt": "2026-12-11T18:16:57.464741+00:00",
+  "currentEpoch": 495283,
+  "currentSlot": 15849082,
   "validatorClientProcessStartedAt": "2026-12-08T04:30:10.250000+00:00",
   "proposalScan": {
-    "epochsScannedTotal": 2928,
+    "epochsScannedTotal": 2934,
     "epochsScannedThisRun": [
-      495228,
-      495227,
-      495226,
-      495225,
-      495224,
-      495223
+      495283,
+      495282,
+      495281,
+      495280,
+      495279,
+      495278
     ],
     "totalConfirmedProposalsTracked": 1,
     "totalConfirmedMissesTracked": 0
@@ -37,21 +37,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847295,
-        "nextAttestationSlot": 15847307
+        "lastAttestedSlot": 15849076,
+        "nextAttestationSlot": 15849076
       }
     },
     {
@@ -74,21 +74,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 749.0,
-        "participationRatePct": 100.0,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847301,
-        "nextAttestationSlot": 15847301
+        "lastAttestedSlot": 15849079,
+        "nextAttestationSlot": 15849079
       }
     },
     {
@@ -111,21 +111,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
-        "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
+        "rewardEffectivenessPct": 95.69,
+        "rewardEthSampled": 4.6864e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847275,
-        "nextAttestationSlot": 15847315
+        "lastAttestedSlot": 15849080,
+        "nextAttestationSlot": 15849080
       }
     },
     {
@@ -148,21 +148,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847265,
-        "nextAttestationSlot": 15847321
+        "lastAttestedSlot": 15849067,
+        "nextAttestationSlot": 15849067
       }
     },
     {
@@ -237,21 +237,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 749.0,
-        "participationRatePct": 100.0,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847266,
-        "nextAttestationSlot": 15847327
+        "lastAttestedSlot": 15849050,
+        "nextAttestationSlot": 15849087
       }
     },
     {
@@ -274,21 +274,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
+        "successfulAttestationsSinceProcessStart": 803.0,
+        "participationRatePct": 99.85,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847293,
-        "nextAttestationSlot": 15847322
+        "lastAttestedSlot": 15849035,
+        "nextAttestationSlot": 15849085
       }
     },
     {
@@ -311,21 +311,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847266,
-        "nextAttestationSlot": 15847316
+        "lastAttestedSlot": 15849080,
+        "nextAttestationSlot": 15849080
       }
     },
     {
@@ -348,21 +348,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 4.8887e-05,
+        "rewardEthSampled": 4.8975e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847273,
-        "nextAttestationSlot": 15847305
+        "lastAttestedSlot": 15849073,
+        "nextAttestationSlot": 15849073
       }
     },
     {
@@ -439,21 +439,21 @@
           "source": true,
           "target": true
         },
-        "successfulAttestationsSinceProcessStart": 748.0,
-        "participationRatePct": 99.93,
+        "successfulAttestationsSinceProcessStart": 804.0,
+        "participationRatePct": 99.98,
         "rewardEffectivenessPct": 100.0,
-        "rewardEthSampled": 5.1945e-05,
+        "rewardEthSampled": 5.2041e-05,
         "rewardEffectivenessEpochsSampled": [
-          495226,
-          495225,
-          495224,
-          495223,
-          495222,
-          495221
+          495281,
+          495280,
+          495279,
+          495278,
+          495277,
+          495276
         ],
         "inactivityScore": 0.0,
-        "lastAttestedSlot": 15847275,
-        "nextAttestationSlot": 15847309
+        "lastAttestedSlot": 15849064,
+        "nextAttestationSlot": 15849064
       }
     }
   ],
