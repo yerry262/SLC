@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:18:23.652867+00:00",
+  "generatedAt": "2026-12-28T06:16:24.571627+00:00",
   "method": "eth_getBalance (Geth JSON-RPC, 'latest') against the home node over ethereum-wg",
   "nodeSource": "http://localhost:8545",
   "wallets": [
@@ -61,7 +61,7 @@
     {
       "address": "0xC56b8D60B0518880fF5AAB65515b845dad89443D",
       "alias": "Validator 7 Tip Jar",
-      "balanceEth": 0.073782,
+      "balanceEth": 0.074732,
       "validatorIndices": [
         88498
       ]
