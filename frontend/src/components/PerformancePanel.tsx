@@ -191,7 +191,7 @@ export function PerformancePanel() {
         </div>
         {attestationChartData.length > 0 ? (
           <div className="performance-panel__chart-plot">
-            <ResponsiveContainer width="100%" height={280}>
+            <ResponsiveContainer width="100%" minWidth={420} height={280}>
               <BarChart data={attestationChartData} barGap={2} barCategoryGap="24%" margin={{ top: 4, right: 8, left: -8, bottom: 4 }}>
                 <CartesianGrid stroke={CHART_HAIRLINE} vertical={false} />
                 <XAxis
