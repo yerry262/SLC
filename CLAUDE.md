@@ -4,7 +4,7 @@
 
 Dashboard for yerry's home-run Ethereum validators (on the dedicated `ethereum`
 node box — `ethereum@yerry.local`, WireGuard `10.44.0.4`, alias `ethereum-wg`
-from Legion; see "Ethereum node box" in `~/CLAUDE_CORNER/CLAUDE.md`). Surfaces
+from Legion; see "Ethereum node box" in `../CLAUDE.md`). Surfaces
 every validator we've operated on the `/` dashboard: earnings, tips, days
 online, blocks proposed, and attestation/committee performance.
 
