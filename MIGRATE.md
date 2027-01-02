@@ -2,7 +2,7 @@
 
 ## Why
 
-`SLC-DASHBOARD-2024` (`~/CLAUDES_ROOM/SLC-DASHBOARD-2024`) is the original
+`SLC-DASHBOARD-2024` (`../SLC-DASHBOARD-2024`) is the original
 dashboard: a set of Jupyter notebooks run through Voila + ngrok, reading live
 from beaconcha.in's website/API and a local Ethereum node's Web3 RPC. `SLC`
 (this repo) is its from-scratch replacement: React/TS/Vite frontend, static
@@ -393,9 +393,9 @@ would go, if approved. Needs, at minimum:
   any new data file.
 - **Node access details** (IPs, ports, WireGuard alias): this repo's
   `CLAUDE.md` under "Ethereum node box" reference, and
-  `~/CLAUDES_ROOM/CLAUDE.md`'s own "Ethereum node box" section.
+  `../CLAUDE.md`'s own "Ethereum node box" section.
 - **Old repo's raw source of truth**, if a number here needs re-checking
-  against the original: `~/CLAUDES_ROOM/SLC-DASHBOARD-2024/SLC/` — treat it
+  against the original: `../SLC-DASHBOARD-2024/SLC/` — treat it
   as read-only reference during migration, not something to edit.
 
 ## Status
