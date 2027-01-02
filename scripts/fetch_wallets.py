@@ -2,7 +2,7 @@
 """Generate frontend/src/data/wallets.json from live node data.
 
 Ports Validator_Wallets.ipynb's "Wallet Information (Liquid)" section (see
-~/CLAUDE_CORNER/SLC-DASHBOARD-2024/SLC/Validator_Wallets.ipynb): the old
+~/CLAUDES_ROOM/SLC-DASHBOARD-2024/SLC/Validator_Wallets.ipynb): the old
 notebook read eth_getBalance directly against 13 hardcoded validator
 "tip jar" wallet addresses plus the deployer address (see that repo's
 Varibles.py: wallet_addresses / wallet_alias, 2024-era but re-verified live

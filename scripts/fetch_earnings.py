@@ -3,7 +3,7 @@
 tips/earnings per validator, computed from our own node's data.
 
 Method (confirmed against the live node during Stage-4 research; see
-CLAUDE_CORNER `Validator Earnings.ipynb` notes and this repo's history):
+CLAUDES_ROOM `Validator Earnings.ipynb` notes and this repo's history):
 
   beaconcha.in (both the HTML page the old notebook scraped, and its JSON
   API) is unusable right now — the HTML page 403s as bot-protected and the
