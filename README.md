@@ -36,3 +36,5 @@ npm run build      # tsc -b + vite build; `npm run preview` serves it on :4173 u
 ```
 
 The Python fetch scripts only work where the node's APIs are reachable; see `.env.example`. Don't commit regenerated data by hand, the node's timer owns `frontend/src/data/*.json`.
+
+Design notes, decisions and requirements: [docs/](docs/README.md)

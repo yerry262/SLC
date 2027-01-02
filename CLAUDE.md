@@ -95,3 +95,5 @@ no key/secret is ever shipped to the client bundle.
 ## Last Updated
 
 2027-01-02
+
+Specs, design decisions (ADRs), requirements and the request backlog live in `docs/` (start at `docs/README.md`).
