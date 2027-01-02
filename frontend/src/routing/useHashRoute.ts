@@ -8,12 +8,9 @@ import { useEffect, useState } from 'react'
 // workspace (Spotify-Webapp-Visualizer's public/404.html) but is vestigial
 // there — that repo has no router at all (no react-router, no <Route>
 // usage), so it isn't actually a proven, load-bearing convention to copy.
-// Path routing here would also be the *first* time this repo's Vite `base`
-// (currently unset, and this site hasn't deployed yet per CLAUDE.md) gets
-// exercised against the real `/SLC/` subpath — two unverified things at
-// once. Hash routing sidesteps both: the `#fragment` never reaches the
-// server, so GitHub Pages just serves index.html regardless of path depth,
-// and it works the same whether or not `base` ever gets set correctly.
+// Hash routing sidesteps both: the `#fragment` never reaches the server, so
+// GitHub Pages (served from the `/SLC/` subpath, see vite.config.ts `base`)
+// just serves index.html regardless of path depth.
 
 function readPath(): string {
   // location.hash includes the leading '#'; strip it and normalize to
